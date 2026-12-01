@@ -1,0 +1,15 @@
+<Project>
+
+  <PropertyGroup>
+	<TargetFramework>net10.0</TargetFramework>
+	<LangVersion>14</LangVersion>
+	<Nullable>enable</Nullable>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<AnalysisLevel>latest</AnalysisLevel>
+	<!-- A03 hygiene: deterministic restore via packages.lock.json (CI restores in locked mode) -->
+	<RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+	<NuGetAudit>true</NuGetAudit>
+	<NuGetAuditMode>all</NuGetAuditMode>
+  </PropertyGroup>
+
+</Project>

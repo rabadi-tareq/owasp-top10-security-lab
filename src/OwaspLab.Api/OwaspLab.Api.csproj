@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Scalar.AspNetCore" />
+    <PackageReference Include="Microsoft.Extensions.Compliance.Redaction" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OwaspLab.Contracts\OwaspLab.Contracts.csproj" />
+    <ProjectReference Include="..\OwaspLab.ServiceDefaults\OwaspLab.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="Slices\A03_SupplyChainFailures\plugins.lock.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

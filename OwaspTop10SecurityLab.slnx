@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OwaspLab.Api/OwaspLab.Api.csproj" />
+    <Project Path="src/OwaspLab.AppHost/OwaspLab.AppHost.csproj" />
+    <Project Path="src/OwaspLab.Contracts/OwaspLab.Contracts.csproj" />
+    <Project Path="src/OwaspLab.ServiceDefaults/OwaspLab.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OwaspLab.SecurityTests/OwaspLab.SecurityTests.csproj" />
+  </Folder>
+</Solution>
